@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "luachat",
+	"version": "${version}",
+	"name": "LuaChat",
+	"description": "A client-side Fabric mod that allows running Lua scripts for chat manipulation",
+	"authors": [
+		"xDeon_"
+	],
+	"contact": {
+		"homepage": "https://github.com/xDeonn/luachat",
+		"sources": "https://github.com/xDeonn/luachat"
+	},
+	"license": "MIT",
+	"icon": "assets/luachat/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.xdeon.luachat.LuaChatClient"
+		]
+	},
+	"mixins": [
+		"luachat.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"fabric-api": "*",
+		"minecraft": "*",
+		"java": ">=17"
+	}
+}
